@@ -1,0 +1,58 @@
+import {
+  Home,
+  LayoutDashboard,
+  Tractor,
+  Bell,
+  ShieldCheck,
+  Calculator,
+  ScanEye,
+  FileScan,
+  Bot,
+  Sprout,
+  CloudSun,
+  FlaskConical,
+  Droplets,
+  CalendarDays,
+  TrendingUp,
+  IndianRupee,
+  Store,
+  Warehouse,
+  Landmark,
+  UserCheck,
+  BookOpen,
+  Recycle,
+  Users,
+  Settings,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  Home,
+  LayoutDashboard,
+  Tractor,
+  Bell,
+  ShieldCheck,
+  Calculator,
+  ScanEye,
+  FileScan,
+  Bot,
+  Sprout,
+  CloudSun,
+  FlaskConical,
+  Droplets,
+  CalendarDays,
+  TrendingUp,
+  IndianRupee,
+  Store,
+  Warehouse,
+  Landmark,
+  UserCheck,
+  BookOpen,
+  Recycle,
+  Users,
+  Settings,
+};
+
+export function IconMapper({ name, size = 18 }) {
+  const Icon = ICON_MAP[name] || Sprout;
+  return <Icon size={size} />;
+}
